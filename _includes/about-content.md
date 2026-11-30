@@ -1,6 +1,4 @@
-**Kerry Ann Burke** is a Dublin-based screenwriter, novelist, stand-up comic, and late-blooming, middle-aged transgender woman.
-
-Recently having completed the coursework for an MA in Screenwriting for Film & Television at the Irish National Film School-IADT, she writes dark comedies, thrillers, and genre stories about survival, identity, and systems that go spectacularly wrong.
+**Kerry Ann Burke** is a Dublin-based screenwriter, novelist and comedian with twenty years of professional experience across journalism and technology. Having completed the coursework for an MA in Screenwriting at Ireland's National Film School, she develops dark comedies, thrillers and genre stories exploring identity, survival and institutional absurdity.
 
 Before entering the MA programme, she spent a decade as a journalist and a decade as a software engineer.
 

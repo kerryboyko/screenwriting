@@ -112,7 +112,7 @@ But I didn't simply file the pitch away after being rejected. One of the things 
 
 In other words, the adaptation attempt became a development process for an original series.
 
-I removed all traces of UHF, Weird Al, and the rest and took the original elements I had created, and with them, developed a new show pitch from the ashes: [Over The Top]({{ 'screenwriting/ideas/over-the-top/' | relative_url }}){: .marked_link }
+I removed all traces of UHF, Weird Al, and the rest and took the original elements I had created, and with them, developed a new show pitch from the ashes: [Over The Top]({{ 'ideas/over-the-top/' | relative_url }}){: .marked_link }
 
 It's funny, really. I set out to adapt a film about a bunch of outsiders who build their own television station because the established media world has no place for them.
 

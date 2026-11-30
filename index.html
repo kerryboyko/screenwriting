@@ -4,19 +4,45 @@ layout: default
 
 {% capture about_content %} {% include about-content.md %} {% endcapture %}
 <section class="hero wrap">
-  <h1>At first, they're funny stories.<br /><em>Then they get sad.</em></h1>
-  <h2>(Which makes it even funnier.)</h2>
-  <p class="intro">
-    Screenplays, novels and original television by Kerry Ann Burke.
-  </p>
+  <div class="hero-flex">
+    <div class="hero-flex__left">
+      <h1>At first, they're funny stories.<br /><em>Then they get sad.</em></h1>
+      <h2>(Which makes it even funnier.)</h2>
+      <p class="intro">
+        Screenplays, novels and original television by Kerry Ann Burke.
+      </p>
+    </div>
+    <div class="hero-flex__right">
+      <div class="blacklist">
+        <img
+          src="{{ '/assets/images/the-black-list-logo.png' | relative_url }}"
+        />
+        <p>
+          <strong>"...smart, humorously dark and inventive"</strong> — The Black List, on <a href="{{ /projects/this-is-bat-country || relative_url}}" class="marked_link"><em>This Is Bat Country</em></a>, June 2026
+        </p>
+        </div>
+      <div class="stowe">
+      <img
+        src="{{ '/assets/images/stowe-laurel.png' | relative_url }}"
+      />
+              <p>
+          <strong>Official Selection — <a href="{{ /projects/polite-company || relative_url}}" class="marked_link"><em>Polite Company</em></a></strong><br/> Stowe Story Labs, Facing In — Facing Out Workshop, Galway Film Fleadh, July 2026
+        </p>
+    </div>
+  </div>
 </section>
+
 <section class="wrap" id="work" aria-labelledby="work-heading">
   <div class="section-heading">
     <p class="eyebrow">THE PORTFOLIO</p>
     <p class="eyebrow">SELECTED WORK · FILM / TELEVISION / BOOKS</p>
   </div>
-    <a class="marked_link" href="{{ '/feed/projects.xml' | relative_url }}">Subscribe to the portfolio via RSS <span class="social-icon png"><img
-        src="{{ '/assets/images/icon_pngs/rss.png' | relative_url }}" /></span></a>
+  <a class="marked_link" href="{{ '/feed/projects.xml' | relative_url }}"
+    >Subscribe to the portfolio via RSS
+    <span class="social-icon png"
+      ><img
+        src="{{ '/assets/images/icon_pngs/rss.png' | relative_url }}" /></span
+  ></a>
   <div class="project-grid">
     {% assign sorted_projects = site.projects | sort: 'order' %} {% for project
     in sorted_projects %}

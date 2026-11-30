@@ -113,3 +113,45 @@ h1 em {
 .back {
   color: var(--accent);
 }
+
+.hero-flex {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 2rem;
+  &__left {
+    flex-grow: 4;
+    width: 70%;
+  }
+  &__right {
+    flex-grow: 1;
+    width: 30%;
+    padding-top: 3rem;
+    & .blacklist {
+      margin-bottom: 1rem;
+      & p {
+        font-size: 0.75rem;
+        margin: 0;
+        color: var(--accent);
+      }
+      & img {
+        width: 100%;
+        background-color: black;
+        border-radius: 0.25rem;
+        color: var(--accent);
+      }
+    }
+    & .stowe {
+      & p {
+        font-size: 0.75rem;
+        margin: 0;
+        color: var(--accent);
+      }
+      & img {
+        width: 100%;
+        background-color: white;
+        border-radius: 0.25rem;
+      }
+    }
+  }
+}
