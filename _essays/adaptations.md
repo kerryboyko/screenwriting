@@ -188,7 +188,7 @@ Because it's both. There's overgeneralization here, but _Dorley_ is a _horror st
 
 </div>
 
-hr/>
+<hr/>
 <div class="adaptation-entry" markdown="1">
 
 ## [Camilla: A Poultry Affair](<https://muppets.disney.com/>){: .marked_link }
