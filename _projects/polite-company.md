@@ -26,7 +26,7 @@ formats:
     url: /assets/scripts/polite-company-short-irish-latest.pdf
 
 order: 1
-logline: After coming out in her forties, a London-based trans comedian returns home for Thanksgiving, where her family's insistence on "keeping the peace" turns a painfully awkward holiday reunion into a crisis she cannot laugh away.
+logline: A trans comedian who came out in her forties returns home for Thanksgiving, where her family's insistence on "keeping the peace" turns an awkward reunion into a crisis she cannot laugh away.
 tagline: A dark comedy about keeping things light.
 genre: Family Tragicomedy
 length: 113 pages
@@ -57,13 +57,11 @@ date: 2026-11-26 08:38:32
 <div class="project-synopsis" markdown="1">
 ### Synopsis
 
-Kelly O'Connell is a forty-three-year-old stand-up comedian who has spent most of her life battling depression without fully understanding why. After finally realizing she is transgender, she begins transitioning and finds herself happier than she has ever been.
-
-Hoping to share that happiness with the people she loves most, Kelly returns home to North Carolina for Thanksgiving, determined to reconnect with her Catholic Irish-American family as her authentic self.
+After decades of unexplained depression, forty-three-year-old stand-up comedian Kelly O'Connell comes out as transgender and finds herself happier than ever. Hoping to share that happiness, she returns to North Carolina for Thanksgiving with her Catholic Irish-American family.
 
 Kelly wants to be herself. Her family wants to keep things polite.
 
-What follows is not outright rejection, but something more complicated: a battle between love, grief, denial, faith, politics, and the unspoken rules of civility. As Kelly struggles to preserve her relationships without sacrificing her identity, every attempt to keep the peace demands another concession.
+What follows is not outright rejection, but something more complicated: a collision of love, grief, faith, politics, and the unspoken rules of civility. Every attempt to keep the peace demands another concession from Kelly.
 
 But after decades of depression and suicidal ideation, what begins as an awkward family conversation gradually reveals itself to be a matter of survival.
 </div>
@@ -71,13 +69,11 @@ But after decades of depression and suicidal ideation, what begins as an awkward
 <div class="project-writers-note" markdown="1">
 ### Writer's Note
 
-*Polite Company* is a deeply personal work, inspired by my own experiences of coming out as transgender in middle age and navigating the consequences within my family.
-
-It is an autobiographical *roman à clef*, and far more faithful to actual events than audiences might expect. Much of the dialogue, including some of its most uncomfortable exchanges, has been reproduced verbatim.
+*Polite Company* is an autobiographical roman à clef based on my experiences of coming out as transgender in middle age. It is more faithful to actual events than audiences might expect: many of its most uncomfortable exchanges are reproduced verbatim.
 
 But *Polite Company* is about more than one family's response to a transgender daughter. It is about how power protects itself by reframing harm as a problem of tone, and how the demand to keep the peace can become a demand for silence.
 
-As a stand-up comedian, I've spent years exploring how humour can make uncomfortable truths easier to confront. But I've also learned that humour can be used to avoid confronting those truths altogether. And, like Kelly, I've learned that there are times when humour simply stops working as a coping mechanism.
+As a stand-up comedian, I've spent years exploring how humour can help us confront uncomfortable truths — or avoid confronting them altogether. Like Kelly, I've also learned that humour has its limits as a coping mechanism.
 
-The stand-up performance that frames the film is not merely a storytelling device. Throughout the story, Kelly is interrupted, corrected, and told to keep her feelings to herself. Onstage, she finally gets to tell her story, uninterrupted.
+The stand-up performance that frames the film serves a thematic purpose: throughout the story, Kelly is interrupted, corrected, and told to keep her feelings to herself. Onstage, she finally gets to tell her story, uninterrupted.
 </div>

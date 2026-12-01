@@ -187,3 +187,59 @@ Most of all, I think that Greaves has told a story with a particular audience in
 Because it's both. There's overgeneralization here, but _Dorley_ is a _horror story_ and _wish fulfillment_ for trans people. And the interesting part is that different people will interpret the same coercive institution differently depending on their experiences, desires, and fears.
 
 </div>
+
+hr/>
+<div class="adaptation-entry" markdown="1">
+
+## [Camilla: A Poultry Affair](<https://muppets.disney.com/>){: .marked_link }
+
+### Format: Feature Film
+### Genre: Romantic Comedy-Drama
+
+<img
+src="{{ '/assets/images/misc/camilla.jpg' | relative_url }}"
+alt="Camilla the Chicken"
+class="book-float-left"
+/>
+
+For decades, audiences have celebrated Gonzo's artistic brilliance, unconventional imagination and spectacular disregard for personal safety. We've laughed at his eccentricities, marvelled at his imagination, and celebrated his absolute refusal to conform to anybody else's expectations.
+
+But what is it like to be in love with Gonzo the Great? 
+
+To love someone whose artistic brilliance is inseparable from his eccentricity. Someone who genuinely wants to make you happy, but whose understanding of happiness operates on an entirely different wavelength. Someone whose greatest professional triumphs frequently involve you sitting in the audience wondering whether you're about to become a widow.
+
+How do you ask someone to take better care of themselves when the very things that frighten you are among the things that made you fall in love with them? 
+
+I think that there's an opportunity here for a romantic comedy-drama exploring neurodiversity, artistic identity, and the delicate balance between loving someone unconditionally and asking them to consider your needs.
+
+It would also be a comedy about a chicken.
+
+These two things are not, I would argue, mutually exclusive. Indeed, I think the ability to explore profound human experiences through inherently ridiculous characters is one of the great artistic achievements of the Muppets.
+
+I suspect there has never been a particularly competitive market for chicken-led romantic tragicomedies. Nevertheless, I believe there is a rather wonderful film waiting to be made here.
+
+### Here's why I think I would be a good person to adapt this:
+
+My girlfriend and I, Sinead, are deeply, truly in love with each other, and we are also some of the craziest people we know. I've lived in eight different countries, started super PACs, switched careers multiple times, and once tried to create a version of the bible that anyone could edit. (I called it "WikiWrit.")
+
+She's been a milliner, a short film director, a museum curator at the Museum of Curiosities, and is currently getting her degree in Art Film. 
+
+We're very compatible. We're also very weird. And we both know what it's like to finally find love ­— and for it to terrify you. 
+
+### How I would adapt it:
+
+I believe the Muppets are at their best when they use inherently absurd characters to explore profoundly human experiences. There is something genuinely moving about the dilemma of loving someone whose most wonderful qualities are also the source of your greatest anxieties.
+
+I think the best love stories are those that express something fundamental about love: you're not in love with someone because of what they do, you're in love with them because of who they are, even when who they are frightens you (_Beauty and the Beast, Edward Scissorhands, The Shape of Water, The Time Traveler's Wife_, etc.). Sometimes the very qualities that make us fall in love with someone are the qualities that make loving them so difficult.
+
+I don't want Camilla to be the long-suffering girlfriend of an eccentric genius. I want to explore what makes her extraordinary in her own right, and what Gonzo sees in her that the rest of us have spent decades overlooking.
+
+Because the really interesting creative challenge here isn't writing Gonzo. We already know Gonzo. It's developing Camilla into someone whose interior life is rich enough to sustain a feature film, without sacrificing the wonderful absurdity of her being an otherwise fairly ordinary chicken.
+
+I want to explore what it means to care for someone without asking them to fundamentally change who they are, and what responsibility comes with being loved that way.
+
+I also want to make a feature-length romantic comedy starring a chicken.
+
+I see no contradiction here.
+
+</div>
